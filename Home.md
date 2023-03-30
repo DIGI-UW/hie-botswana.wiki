@@ -7,6 +7,8 @@
 ### Interoperability Layer: OpenHIM
 
 ### Client Registry: OpenCR
+![image](https://user-images.githubusercontent.com/711826/228952170-ebd678e0-5183-4e23-b511-cf5d1c06121a.png)
+
 OpenHIE Specs: https://guides.ohie.org/arch-spec/openhie-component-specifications-1/client-registry
 Implementation Github: https://github.com/intrahealth/client-registry
 Test Server: https://hie-pilot.gov.bw/crux/
