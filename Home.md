@@ -6,8 +6,12 @@
 
 ### Interoperability Layer: OpenHIM
 ![image](https://user-images.githubusercontent.com/711826/228952645-2185965b-ade0-46e8-9b6e-48b317c69cbd.png)
-OpenHIE Specs: 
+
+OpenHIE Specs: https://guides.ohie.org/arch-spec/openhie-component-specifications-1/openhie-interoperability-layer-iol 
 Implementation: 
+https://github.com/jembi/openhim-console
+https://github.com/jembi/openhim-core-js
+
 Test Server: https://hie-pilot.gov.bw/
 
 ### Client Registry: OpenCR
