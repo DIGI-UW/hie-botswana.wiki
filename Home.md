@@ -4,3 +4,25 @@
 
 ## Component Overview
 
+### Interoperability Layer
+### Client Registry: OpenCR
+OpenHIE Specs: https://guides.ohie.org/arch-spec/openhie-component-specifications-1/client-registry
+Implementation Github: https://github.com/intrahealth/client-registry
+Test Server: https://hie-pilot.gov.bw/crux/
+
+Core Function: 
+- Maintain a central registry of patients and their demographics
+- Maintain cross-references between patient identities 
+
+The Client Registry (CR) manages cross-referencing between Patient identities from various systems. For the initial phases of the Botswana HIE, we're utilizing the CR for the following two workflows:
+   1. Patient Identity validation with national civil registration systems. 
+   2. Management of patient identity across IPMS, PIMS, and OpenMRS-based centralized EMR.  
+
+The CR receives true representations of patient records from various client systems in the form of FHIR `Patient` resources, and maintains links between the records that represent the same identity. The Client Registry has the ability to automatically match patients based on pre-defined deterministic and probabilistic decision rules, and also to mark potential matches for future human adjudication. 
+
+The CR has a simple UI that would be utilized strictly by high-level administration to manage human adjudication. 
+
+The majority of the CR functionality is accessed through it's API service layer, which is secured and managed by OpenHIM. OpenCR runs as a [OpenHIM Mediator](http://openhim.org/docs/user-guide/mediators/).
+
+### Shared Health Record: SHR
+https://github.com/I-TECH-UW/shared-health-record
