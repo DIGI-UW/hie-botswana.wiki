@@ -2,7 +2,7 @@
 
 ## Architecture
 
-## Component Overview
+## HIE Component Overview
 
 ### Interoperability Layer: OpenHIM
 ![image](https://user-images.githubusercontent.com/711826/228952645-2185965b-ade0-46e8-9b6e-48b317c69cbd.png)
@@ -33,3 +33,25 @@ The majority of the CR functionality is accessed through it's API service layer,
 
 ### Shared Health Record: SHR
 https://github.com/I-TECH-UW/shared-health-record
+
+### Terminology Service: Open Concept Lab
+
+## Client Systems
+
+### PIMS
+
+### IPMS
+
+### Centralized EMR
+
+## Other Tools and Services
+
+### HL7-FHIR Translation Service
+
+### Omang / BDRS / Immigration API Services
+
+### Concept Mapping Utility
+
+### 
+
+
