@@ -17,9 +17,9 @@ Test Server: https://hie-pilot.gov.bw/
 ### Client Registry: OpenCR
 ![image](https://user-images.githubusercontent.com/711826/228952170-ebd678e0-5183-4e23-b511-cf5d1c06121a.png)
 
-OpenHIE Specs: https://guides.ohie.org/arch-spec/openhie-component-specifications-1/client-registry
-Implementation: https://github.com/intrahealth/client-registry
-Test Server: https://hie-pilot.gov.bw/crux/
+- OpenHIE Specs: https://guides.ohie.org/arch-spec/openhie-component-specifications-1/client-registry
+- Implementation: https://github.com/intrahealth/client-registry
+- Test Server: https://hie-pilot.gov.bw/crux/
 
 Core Function: 
 - Maintain a central registry of patients and their demographics
@@ -56,6 +56,11 @@ https://github.com/I-TECH-UW/shared-health-record
 
 ### Concept Mapping Utility
 
-### 
+### Locatation Mapping Utility
+This utility is triggered by BW-specific workflows and is synchronized by Kafka. 
+
+This utility is able to access the official Facility codes that the MOH uses through the MFL API. 
+
+This utility is used to maintain and utilize mappings between the MFL facility list and the IPMS facility mnemonics. Such mappings are required for the laboratory workflows to properly route lab orders coming from PIMS and the OpenMRS EMR to the right facility code in IPMS. 
 
 
