@@ -4,7 +4,8 @@
 
 ## Component Overview
 
-### Interoperability Layer
+### Interoperability Layer: OpenHIM
+
 ### Client Registry: OpenCR
 OpenHIE Specs: https://guides.ohie.org/arch-spec/openhie-component-specifications-1/client-registry
 Implementation Github: https://github.com/intrahealth/client-registry
