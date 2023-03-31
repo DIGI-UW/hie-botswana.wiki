@@ -40,6 +40,8 @@ The majority of the CR functionality is accessed through it's API service layer,
 https://github.com/I-TECH-UW/shared-health-record
 
 ### Terminology Service: Open Concept Lab
+https://github.com/OpenConceptLab/oclapi2
+https://github.com/OpenConceptLab/oclweb2
 
 ## Client Systems
 
@@ -75,4 +77,12 @@ This utility is able to access the official Facility codes that the MOH uses thr
 
 This utility is used to maintain and utilize mappings between the MFL facility list and the IPMS facility mnemonics. Such mappings are required for the laboratory workflows to properly route lab orders coming from PIMS and the OpenMRS EMR to the right facility code in IPMS. 
 
+## Workflows
+
+### Patient Identity Workflows
+- https://profiles.ihe.net/ITI/PIXm/index.html
+- https://profiles.ihe.net/ITI/PDQm/index.html
+
+### Laboratory Workflows
+- https://b-techbw.github.io/bw-lab-ig/
 
