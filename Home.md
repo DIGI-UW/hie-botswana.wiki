@@ -1,6 +1,7 @@
 # The Botswana Health Information Exchange
 
 ## Architecture
+![image](https://user-images.githubusercontent.com/711826/229021598-069441db-49b5-4924-9d93-84ff9d1dec4b.png)
 
 ## HIE Component Overview
 
