@@ -43,20 +43,31 @@ https://github.com/I-TECH-UW/shared-health-record
 ## Client Systems
 
 ### PIMS
+EMR System
 
 ### IPMS
+EMR and LIS System
 
 ### Centralized EMR
+OpenMRS-based EMR System 
 
 ## Other Tools and Services
 
 ### HL7-FHIR Translation Service
+https://github.com/I-TECH-UW/openhim-mediator-fhir-converter
+
+Conversion utility running as an OpenHIM Mediator
 
 ### Omang / BDRS / Immigration API Services
 
-### Concept Mapping Utility
+https://github.com/I-TECH-UW/OmangSVC
 
-### Locatation Mapping Utility
+API Layer for Registry Services
+
+### Concept Mapping Utility
+This utility receives jobs through a Kafka topic and utilizes the Terminology Service to translate between PIMS, IPMS, and OpenMRS codes and terminologies. 
+
+### Location Mapping Utility
 This utility is triggered by BW-specific workflows and is synchronized by Kafka. 
 
 This utility is able to access the official Facility codes that the MOH uses through the MFL API. 
